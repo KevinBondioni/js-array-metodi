@@ -6,18 +6,24 @@ const stelleRecensioni = [5, 3, 4, 5, 2, 5, 1, 4];
 
 /*
   QUALE METODO? (una risposta per ogni domanda della traccia)
-  Voglio:
-  Metodo:
+  Voglio: il numero delle recensioni con 4 o piu stelle 
+  Metodo: ogni volta che ho una recensione che rispettal e caratteristiche aggiungo 1
   Restituisce:
 
   STEPS
-  1 -
+  1 - 
   2 -
   3 -
 */
 
 // # Il tuo codice
 
+const totaleRecensioni = stelleRecensioni.filter(
+  (recensione) => {
+    return recensione >= 4
+  })
+console.log(totaleRecensioni)
+console.log(totaleRecensioni.length)
 
 // # Le prove: una riga di console.log per ogni caso di "Come verifichi"
 
