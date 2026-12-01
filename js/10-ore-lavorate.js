@@ -12,13 +12,26 @@ const oreLavorate = [8, 7.5, 9, 6, 8.25];
   Restituisce:
 
   STEPS
-  1 -
+  1 - 
   2 -
   3 -
 */
 
 // # Il tuo codice
 
+minutiLavorati = oreLavorate.map(ore => ore * 60)
 
+console.log(minutiLavorati)
+
+minutiLavorati.forEach((minuti, index) => {
+  console.log(`${giorniSettimana[index]}: ${minuti} minuti`)
+});
+
+totale = 0
+minutiLavorati.forEach((minuti) => {
+  totale += minuti
+});
+
+console.log(totale)
 // # Le prove: una riga di console.log per ogni caso di "Come verifichi"
 

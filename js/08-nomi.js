@@ -17,7 +17,11 @@ const nomiIscritti = ['Al', 'Ugo', 'Marta', 'Federico', 'Lia', 'Giovanni', 'Elen
 */
 
 // # Il tuo codice
+const nomiPerIlBadge = nomiIscritti.filter((nome) => nome.length >= 3 && nome.length <= 5)
 
-
+console.log(nomiPerIlBadge)
 // # Le prove: una riga di console.log per ogni caso di "Come verifichi"
 
+const nomiIscritti2 = ['Anna', 'Bea', 'Massimo']
+const nomiPerIlBadge2 = nomiIscritti2.filter((nome) => nome.length >= 3 && nome.length <= 5)
+console.log(nomiPerIlBadge2)
